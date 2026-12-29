@@ -3,7 +3,9 @@ updates:
 - package-ecosystem: github-actions
   directory: "/"
   schedule:
-    interval: weekly
+    # Dependabot supports daily, weekly, or monthly intervals; daily is the
+    # closest supported option to checking every two days.
+    interval: daily
     time: '07:00'
   reviewers:
   - benknight135
